@@ -16,7 +16,7 @@ class Env {
   // News cache duration (60 minutes - news changes slower)
   static const Duration newsCacheDuration = Duration(minutes: 60);
   // Enable/disable real API (set to false to use mock data during development)
-  static const bool useRealApi = true;
+  static const bool useRealApi = alphaVantageKey != '' && newsApiKey != '';
   
   // Debug logging
   static const bool enableDebugLogs = true;

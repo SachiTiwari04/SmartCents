@@ -185,7 +185,7 @@ Market estimates are illustrative, not validated investment forecasts.
 1. Clone the repository
 2. Run `flutter pub get` to install dependencies
 3. Configure Firebase credentials
-4. Run `flutter run` to start the app
+4. Run locally with `flutter run --dart-define=ALPHA_VANTAGE_API_KEY=YOUR_KEY --dart-define=NEWS_API_KEY=YOUR_KEY` (replace placeholders locally). For production, keep provider secrets on a backend.
 
 ### Firebase Setup
 - Enable Firestore Database

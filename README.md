@@ -2,6 +2,14 @@
 
 A cyberpunk-themed personal finance management application built with Flutter, featuring gamification, real-time data tracking, and comprehensive financial insights.
 
+## Market Data & Analytics
+
+- [Stock API service](lib/services/stock_api_service.dart): Alpha Vantage price and historical data, NewsAPI headlines and sentiment-based stock estimates.
+- [Sentiment analyzer](lib/services/sentiment_analyzer.dart): weighted headline scoring and aggregation (rule-based, not an LLM).
+- [Cache service](lib/services/cache_service.dart): time-limited local caching to reduce repeated API requests.
+
+Market estimates are illustrative, not validated investment forecasts.
+
 ## 🎮 Key Features
 
 ### 1. **Dashboard Screen**
@@ -210,7 +218,7 @@ A cyberpunk-themed personal finance management application built with Flutter, f
 
 - **Firebase Authentication**: Secure user authentication with Google Sign-In
 - **Firestore Security Rules**: User-specific data access control
-- **No Hardcoded Secrets**: All credentials managed through Firebase console
+- **API credentials**: Configure market-data keys locally; do not commit real credentials. Client-side keys are not suitable for production secret storage.
 
 ## 📝 Code Quality
 

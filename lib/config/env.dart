@@ -1,9 +1,9 @@
 // lib/config/env.dart
 import 'package:flutter/foundation.dart';
 class Env {
-  // ⚠️ REPLACE THESE WITH YOUR ACTUAL API KEYS
-  static const String alphaVantageKey = '1KRHT1HG2ULDZNLB';
-  static const String newsApiKey = '0bb5a08cd7084c4f9c948d603d5edc26';
+  // Supply local development keys via --dart-define; never commit credentials.
+  static const String alphaVantageKey = String.fromEnvironment('ALPHA_VANTAGE_API_KEY');
+  static const String newsApiKey = String.fromEnvironment('NEWS_API_KEY');
   
   // API Endpoints
   static const String alphaVantageBase = 'https://www.alphavantage.co/query';
